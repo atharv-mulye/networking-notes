@@ -1,1 +1,268 @@
+# What Is a Network ?
 
+## 1. What Is a Network ?
+
+A **computer network is a collection of two or more devices connected together so they can communicate and share information or resources.**
+
+These devices can include :
+
+- Computers and laptops
+- Smartphones
+- Servers
+- Printers
+- Routers
+- Switches
+- Security cameras
+- IoT devices
+
+Devices can connect through:
+
+- **Wired connections :** Using physical cables such as Ethernet cables.
+- **Wireless connections :** Using wireless signals such as Wi-Fi.
+
+### Real-World Example
+
+<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/c5f97b00-8188-47cc-8f2a-0d9e6c3f14f9" />
+
+Imagine you have:
+
+- One laptop
+- One desktop computer
+- One printer
+
+All three devices are connected to the same Wi-Fi router.
+
+You want to print a document from your laptop.
+
+Your laptop sends the document through the network to the printer, and the printer prints it.
+
+#### How is this possible ?
+
+Because all three devices are connected to the same network and can communicate with each other.
+
+The network allows devices to exchange information without physically transferring files using USB drives.
+
+---
+
+## 2. Why Do We Need Networks ?
+
+Imagine networks didn't exist.
+
+- Computers couldn't easily share files.
+- Employees couldn't access shared company resources.
+- Organizations couldn't centrally manage their systems.
+- Users couldn't easily access remote systems.
+- Devices couldn't communicate through network connections.
+
+Networks solve these problems.
+
+### A. Communication
+
+Devices can exchange information with each other.
+
+**Example :** Your laptop communicates with a web server when you open a website.
+
+### B. Resource Sharing
+
+Multiple devices can use the same resource.
+
+**Example :** Ten employees can use one network printer instead of having ten separate printers.
+
+### C. Data Sharing
+
+Devices can exchange files and information.
+
+**Example :** An employee accesses a shared company folder from their computer.
+
+### D. Centralized Management
+
+Organizations can manage multiple devices and systems through centralized infrastructure.
+
+**Example :** An organization manages hundreds of employee computers through centralized management systems.
+
+### E. Remote Access
+
+Users can access systems located somewhere else.
+
+**Example :** An employee working from home connects to their company's internal network through a VPN (Virtual Private Network).
+
+---
+
+## 3. How Does a Network Work ?
+
+<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/5fc20a55-66ee-4698-8ed9-eee077764087" />
+
+Let's understand this through a simple example.
+
+Suppose :
+
+- Computer A wants to send a file to Computer B.
+- Both computers are connected to the same network.
+
+### Step-by-Step Process
+
+1. Computer A has some information it wants to send.
+2. It prepares the information for transmission.
+3. The information travels through the network using a wired or wireless connection.
+4. Network devices help deliver the information to Computer B.
+5. Computer B receives the information.
+
+That's the basic idea of network communication.
+
+**Important :** This is only a high-level explanation. We will understand the internal mechanisms in upcoming topics, including MAC addresses, IP addresses, switches, routers and network protocols.
+
+### Quick Note 
+
+#### Communication Between Devices on Same and Different Networks
+
+Two devices do not always need to be connected to the same network to communicate.
+
+##### 1. Devices on the Same Network
+
+- Devices connected to the same local network (LAN) can communicate directly through the local network.
+- An Internet connection is not necessary for local communication, provided the network is functioning.
+
+**Example :** Two laptops connected to the same Wi-Fi router can share files even when the Internet is disconnected.
+
+##### 2. Devices on Different Networks
+
+- Devices connected to different networks can also communicate.
+- They need a communication path connecting those networks.
+- This connection can be through the public Internet or a private network such as a company's WAN.
+- Routers forward data between different networks. This process is called **Routing**.
+
+**Example :** A laptop in Mumbai can communicate with a computer in Pune through the Internet, provided the necessary connectivity and access permissions are available.
+
+##### Key Difference
+
+| Same Network | Different Networks |
+|---|---|
+| Local communication is possible | Requires a path connecting the networks |
+| Internet is not necessary | Internet or a private network can provide connectivity |
+| Example: Two devices on the same Wi-Fi | Example: Devices in different cities |
+
+**Remember :** Different networks do not necessarily need the Internet. They need a route or communication path connecting them.
+
+---
+
+## 4. Real-World Example : Accessing YouTube
+
+<img width="1417" height="640" alt="image" src="https://github.com/user-attachments/assets/6a3bcede-a0d4-4d7d-ba5a-abab7765981e" />
+
+Consider what happens when you open YouTube on your laptop.
+
+### Step-by-Step Process
+
+1. You open YouTube in your browser.
+2. Your laptop sends a request through your network.
+3. Your router forwards the traffic towards the Internet.
+4. The request eventually reaches YouTube's infrastructure.
+5. YouTube processes the request.
+6. The requested content is sent back through the network.
+7. Your browser displays the video.
+
+Notice something important:
+
+Your laptop and YouTube's servers are not physically connected with a cable.
+
+They communicate through multiple interconnected networks.
+
+This is the foundation of how the Internet works.
+
+---
+
+## 5. Networking in Cybersecurity
+
+Networking is extremely important in cybersecurity because almost every digital interaction involves communication between devices and systems.
+
+Let's understand how different cybersecurity fields use networking.
+
+| Cybersecurity Area | How Networking Is Used |
+|---|---|
+| Penetration Testing | Discovering hosts, ports and services |
+| Red Teaming | Understanding network paths and identifying exposed systems |
+| SOC Operations | Monitoring network traffic and investigating suspicious connections |
+| Network Defense | Configuring firewalls and preventing unauthorized access |
+| Cloud Security | Securing communication between cloud resources |
+| Network Forensics | Analyzing captured network packets |
+
+**Important:** Offensive security testing must only be performed on systems and lab environments where you have permission.
+
+---
+
+## 6. Important Terminology
+
+| Term | Meaning |
+|---|---|
+| Network | Connected devices that can communicate and share resources |
+| Device | Physical or virtual equipment connected to a network |
+| Communication | Exchange of information between devices |
+| Wired Network | Network using physical cables |
+| Wireless Network | Network using wireless signals |
+| Resource Sharing | Sharing printers, files, storage, etc. |
+| Network Infrastructure | Devices and systems that enable communication |
+
+---
+
+## 7. Difference Between Network and Internet
+
+Network and Internet are related, but they are not the same.
+
+### What Is a Network ?
+
+A network is a collection of connected devices that can communicate and share resources.
+
+**Example:** Your home network containing your laptop, smartphone, smart TV and Wi-Fi router.
+
+### What Is the Internet ?
+
+The Internet is a global network of interconnected networks.
+
+It connects millions of private, public, educational, business and government networks worldwide.
+
+### Key Differences
+
+| Network | Internet |
+|---|---|
+| Connects two or more devices | Connects many networks globally |
+| Can be small or large | Global in scope |
+| Can work without Internet access | Provides connectivity between participating networks |
+| Can be private or public | Globally interconnected system |
+| Example: Home Wi-Fi network | Example: Accessing Google |
+
+### Practical Scenario
+
+Suppose your Internet Service Provider (ISP) disconnects your Internet connection.
+
+What happens ?
+
+**Your home network can remain active:**
+
+- Your laptop can still connect to your Wi-Fi router.
+- Your phone can still connect to your Wi-Fi router.
+- Local devices may still communicate with each other if the required local services are available.
+
+**However, Internet-hosted services may become unreachable:**
+
+- Google websites won't load.
+- YouTube won't load.
+- Other Internet services won't be accessible.
+
+### Remember
+
+- **Network :** A group of connected devices.
+- **Internet :** A massive collection of interconnected networks.
+
+Every Internet connection involves networking, but not every network needs an Internet connection.
+
+---
+
+## 8. Important Points to Remember
+
+1. A computer network connects two or more devices so they can communicate and share resources.
+2. Networks can use wired or wireless connections.
+3. Networks support communication, resource sharing, data sharing, centralized management and remote access.
+4. Devices can communicate through a local network without an Internet connection.
+5. The Internet is a global collection of interconnected networks.
+6. Networking is a fundamental concept in penetration testing, red teaming, SOC operations, network defense and cloud security.
+7. Detailed communication mechanisms will be covered in upcoming topics.
