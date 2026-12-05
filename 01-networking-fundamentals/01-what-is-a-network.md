@@ -17,8 +17,20 @@ These devices can include:
 
 Devices can connect through:
 
-- **Wired connections:** Using physical cables such as Ethernet cables.
-- **Wireless connections:** Using wireless signals such as Wi-Fi.
+### Wired Connections
+
+These use physical cables such as:
+
+- Ethernet (Twisted Pair) – most common in LANs
+- Coaxial Cable – cable TV, some internet connections
+- Fiber Optic Cable – uses light signals for very high-speed, long-distance communication
+
+### Wireless Connections
+
+Wireless communication uses electromagnetic signals, such as:
+
+- **Radio waves** (Wi-Fi, Bluetooth, Cellular (4G/5G))
+- **Infrared signals** (TV remote controls, short-range communication)
 
 ### Real-World Example
 
